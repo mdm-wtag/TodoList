@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    font-family: Arial, serif, 'Times New Roman';
+}
+
+.add-list{
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.add-list span{
+    border: none;
+    height: auto;
+    color: red;
+}
+
+.todo{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 450px;
+}
+
+.todo > * {
+    height: 30px;
+    border: 1.5px solid black;
+    border-radius: 5px;
+    padding: 2px;
+    padding-left: 5px;
+    font-size: medium;
+}
+
+.todo .todoDescription{
+    height: 60px;
+}
+body h1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.todoList {
+    margin: 0px 15px 0px 15px;
+}
+
+.todoList > *{
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+.todoList .finalTodo .titleAndDescription .titleAndDate{
+    display: flex;
+    align-items: center;
+}
+
+.todoList .finalTodo .titleAndDescription .titleAndDate p{
+    margin-left: 15px ;
+}
+
+.todoList .finalTodo .markAndDelete{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.todoList .finalTodo .markAndDelete button{
+    height: 25px;
+    width: 100px;
+    margin: 7px 0px;
+    border-radius: 7px;
+    border: 1.5px solid black;
+}
+

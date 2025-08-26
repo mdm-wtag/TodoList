@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="add-list">
+        <h1>Focus on what matters most</h1>
+        <div class="todo" id="todo">
+            <input type="text" id="todoTitle" placeholder="Enter title"> <br>
+            <textarea class="todoDescription" id="todoDescription" placeholder="Enter description"></textarea> <br>
+            <input type="date" class="todoDate" id="todoDate"><br>
+            <button id='addTodo' type="button">Add</button>
+            <span id="spanError" style="display:none"></span>
+        </div>
+     </div>
+     
+     <hr>
+
+     <h1>Here are the tasks</h1>
+
+     <div class="todoList" id="todoList">
+
+     </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
